@@ -1,3 +1,5 @@
+
+
 # Price-Checking-Tools
 Multiple scripts that return statistical data on different marketplaces for mainly sneakers. 
 
@@ -41,7 +43,7 @@ An example of how to pass arguments is shown below:
 python StockXBot.py 'yeezy 350 creams'
 ```
 
-For `ebayBot.py`, the first argument is whether you want sold prices or current prices with the second argument being the item.
+For `eBayBot.py`, the first argument is whether you want sold prices or current prices with the second argument being the item.
 As such the first argument should be passed either as `current` or `sold`.
 An example is shown below:
 ```
